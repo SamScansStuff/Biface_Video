@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synced Video & 3D Models</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Split-screen container */
+    .container {
+      display: flex;
+      height: 100%;
+      width: 100%;
+    }
+
+    /* Left side: Native Video Player */
+    .video-pane {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #000;
+      padding: 20px;
+    }
+
+    video {
+      width: 100%;
+      max-height: 100%;
+      border-radius: 8px;
+      background: #000;
+    }
+
+    /* Right side: 3D Models */
+    .model-pane {
+      flex: 1;
+      position: relative;
+      background-color: #1e1e1e;
+      border-left: 1px solid #333;
+    }
+
+    /* Stack all iframes on top of each other and hide by default */
+    .model-frame {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease-in-out;
+    }
+
+    /* Class added via JS when the timestamp matches */
+    .model-frame.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Placeholder text when no model is active */
+    .placeholder {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #666;
+      font-size: 1.1rem;
+      pointer-events: none;
+    }
+
+    /* Responsive stacking for mobile devices */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .model-pane {
+        border-left: none;
+        border-top: 1px solid #333;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- LEFT PANE: GitHub-Hosted MP4 Video -->
+    <div class="video-pane">
+      <video id="main-video" controls preload="metadata">
+        <source src="https://raw.githubusercontent.com/SamScansStuff/Biface_Video/main/biface_animation_2026_reduced.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <!-- RIGHT PANE: 3D Model Iframes -->
+    <div class="model-pane">
+      <div class="placeholder">Play video to view 3D models...</div>
+
+      <!-- Model 1: -->
+      <iframe 
+        class="model-frame" 
+        data-start="16" 
+        data-end="22" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349c48d159aff470aa2c0/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+
+      <!-- Model 2: Appears 34s - 50s -->
+      <iframe 
+        class="model-frame" 
+        data-start="22" 
+        data-end="29" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13487a40bec96a23006d50/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+      <!-- Model 3: Appears 50s - 66s -->
+      <iframe 
+        class="model-frame" 
+        data-start="29" 
+        data-end="36" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13488724718a232704ae31/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+      <!-- Model 4: Appears 66s - 86s -->
+      <iframe 
+        class="model-frame" 
+        data-start="36" 
+        data-end="42" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489224718a232704ae32/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+      <!-- Model 5: Appears 86s - 102s -->
+      <iframe 
+        class="model-frame" 
+        data-start="42" 
+        data-end="49" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489c40bec96a23006d51/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+      <!-- Model 6: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="49" 
+        data-end="56" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490624718a232704ae33/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 7: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="56" 
+        data-end="62" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490ca2eb6e130707bc92/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 8: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="62" 
+        data-end="69" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13491824718a232704ae34/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 9: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="69" 
+        data-end="75" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13492840bec96a23006d54/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 10: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="75" 
+        data-end="83" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134933a2eb6e130707bc93/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 11: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="83" 
+        data-end="88" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13493ea2eb6e130707bc94/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 12: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="88" 
+        data-end="95" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134955a2eb6e130707bc95/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Model 13: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="95" 
+        data-end="101" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13496124718a232704ae36/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+          <!-- Biface Model: Appears 102s - 118s -->
+      <iframe 
+        class="model-frame" 
+        data-start="101" 
+        data-end="118" 
+        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349eb9187fec5750d79d5/null/true"
+        allow="autoplay; fullscreen; xr-spatial-tracking">
+      </iframe>
+      
+      
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById('main-video');
+    const models = document.querySelectorAll('.model-frame');
+
+    // Syncs automatically on play, pause, and timeline scrubbing
+    video.addEventListener('timeupdate', () => {
+      const currentTime = video.currentTime;
+
+      models.forEach(model => {
+        const startTime = parseFloat(model.getAttribute('data-start'));
+        const endTime = parseFloat(model.getAttribute('data-end'));
+
+        if (currentTime >= startTime && currentTime <= endTime) {
+          model.classList.add('active');
+        } else {
+          model.classList.remove('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

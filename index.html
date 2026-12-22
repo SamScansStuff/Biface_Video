@@ -60,13 +60,15 @@
       height: 100%;
       border: none;
       opacity: 0;
+      visibility: hidden;
       pointer-events: none;
-      transition: opacity 0.4s ease-in-out;
+      transition: opacity 0.4s ease-in-out, visibility 0.4s;
     }
 
     /* Class added via JS when the timestamp matches */
     .model-frame.active {
       opacity: 1;
+      visibility: visible;
       pointer-events: auto;
     }
 
@@ -104,143 +106,144 @@
       </video>
     </div>
 
-    <!-- RIGHT PANE: 3D Model Iframes -->
+    <!-- RIGHT PANE: 3D Model Iframes (Lazy-loaded via data-src) -->
     <div class="model-pane">
       <div class="placeholder">Play video to view 3D models...</div>
 
-      <!-- Model 1: -->
+      <!-- Model 1: Appears 16s - 22s -->
       <iframe 
         class="model-frame" 
         data-start="16" 
         data-end="22" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349c48d159aff470aa2c0/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349c48d159aff470aa2c0/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
 
-      <!-- Model 2: Appears 34s - 50s -->
+      <!-- Model 2: Appears 22s - 29s -->
       <iframe 
         class="model-frame" 
         data-start="22" 
         data-end="29" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13487a40bec96a23006d50/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13487a40bec96a23006d50/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-      <!-- Model 3: Appears 50s - 66s -->
+      <!-- Model 3: Appears 29s - 36s -->
       <iframe 
         class="model-frame" 
         data-start="29" 
         data-end="36" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13488724718a232704ae31/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13488724718a232704ae31/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-      <!-- Model 4: Appears 66s - 86s -->
+      <!-- Model 4: Appears 36s - 42s -->
       <iframe 
         class="model-frame" 
         data-start="36" 
         data-end="42" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489224718a232704ae32/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489224718a232704ae32/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-      <!-- Model 5: Appears 86s - 102s -->
+      <!-- Model 5: Appears 42s - 49s -->
       <iframe 
         class="model-frame" 
         data-start="42" 
         data-end="49" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489c40bec96a23006d51/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13489c40bec96a23006d51/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-      <!-- Model 6: Appears 102s - 118s -->
+      <!-- Model 6: Appears 49s - 56s -->
       <iframe 
         class="model-frame" 
         data-start="49" 
         data-end="56" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490624718a232704ae33/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490624718a232704ae33/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 7: Appears 102s - 118s -->
+      <!-- Model 7: Appears 56s - 62s -->
       <iframe 
         class="model-frame" 
         data-start="56" 
         data-end="62" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490ca2eb6e130707bc92/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13490ca2eb6e130707bc92/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 8: Appears 102s - 118s -->
+      <!-- Model 8: Appears 62s - 69s -->
       <iframe 
         class="model-frame" 
         data-start="62" 
         data-end="69" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13491824718a232704ae34/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13491824718a232704ae34/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 9: Appears 102s - 118s -->
+      <!-- Model 9: Appears 69s - 75s -->
       <iframe 
         class="model-frame" 
         data-start="69" 
         data-end="75" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13492840bec96a23006d54/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13492840bec96a23006d54/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 10: Appears 102s - 118s -->
+      <!-- Model 10: Appears 75s - 83s -->
       <iframe 
         class="model-frame" 
         data-start="75" 
         data-end="83" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134933a2eb6e130707bc93/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134933a2eb6e130707bc93/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 11: Appears 102s - 118s -->
+      <!-- Model 11: Appears 83s - 88s -->
       <iframe 
         class="model-frame" 
         data-start="83" 
         data-end="88" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13493ea2eb6e130707bc94/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13493ea2eb6e130707bc94/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 12: Appears 102s - 118s -->
+      <!-- Model 12: Appears 88s - 95s -->
       <iframe 
         class="model-frame" 
         data-start="88" 
         data-end="95" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134955a2eb6e130707bc95/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b134955a2eb6e130707bc95/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Model 13: Appears 102s - 118s -->
+      <!-- Model 13: Appears 95s - 101s -->
       <iframe 
         class="model-frame" 
         data-start="95" 
         data-end="101" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13496124718a232704ae36/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b13496124718a232704ae36/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
       
-          <!-- Biface Model: Appears 102s - 118s -->
+      <!-- Biface Model: Appears 101s - 118s -->
       <iframe 
         class="model-frame" 
         data-start="101" 
         data-end="118" 
-        src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349eb9187fec5750d79d5/null/true"
+        data-src="https://anthrolabs.elevator.umn.edu/asset/getEmbed/6b1349eb9187fec5750d79d5/null/true"
         allow="autoplay; fullscreen; xr-spatial-tracking">
       </iframe>
-      
-      
     </div>
   </div>
 
   <script>
     const video = document.getElementById('main-video');
     const models = document.querySelectorAll('.model-frame');
+
+    // Start loading a model this many seconds before it appears
+    const PRELOAD_BUFFER = 5;
 
     // Syncs automatically on play, pause, and timeline scrubbing
     video.addEventListener('timeupdate', () => {
@@ -249,7 +252,19 @@
       models.forEach(model => {
         const startTime = parseFloat(model.getAttribute('data-start'));
         const endTime = parseFloat(model.getAttribute('data-end'));
+        const dataSrc = model.getAttribute('data-src');
+        const currentSrc = model.getAttribute('src');
 
+        // 1. Load iframe slightly before it is needed, and unload once passed
+        const shouldBeLoaded = currentTime >= (startTime - PRELOAD_BUFFER) && currentTime <= (endTime + 1);
+
+        if (shouldBeLoaded && (!currentSrc || currentSrc === 'about:blank')) {
+          model.setAttribute('src', dataSrc);
+        } else if (!shouldBeLoaded && currentSrc && currentSrc !== 'about:blank') {
+          model.setAttribute('src', 'about:blank');
+        }
+
+        // 2. Toggle visibility strictly within [start, end]
         if (currentTime >= startTime && currentTime <= endTime) {
           model.classList.add('active');
         } else {
